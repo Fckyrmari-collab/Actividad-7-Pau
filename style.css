@@ -1,0 +1,272 @@
+
+:root {
+    --primary-color: #E8A7A1;      
+    --primary-dark: #D4938D;
+    --secondary-color: #4A3E40;    
+    --accent-color: #F7D6D0;     
+    --bg-app: #FAF5F6;             
+    --bg-card: #FFFFFF;
+    --text-main: #332A2B;
+    --text-muted: #8A7A7B;
+    --border-color: #EFE6E7;
+    --success-color: #9DBF9E;     
+    --danger-color: #E09F9D;       
+    --shadow: 0 4px 10px rgba(74, 62, 64, 0.03), 0 1px 3px rgba(74, 62, 64, 0.02);
+    --radius: 12px;
+}
+
+* {
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+    font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+}
+
+body {
+    background-color: var(--bg-app);
+    color: var(--text-main);
+    padding: 40px 20px;
+    line-height: 1.6;
+}
+
+.container {
+    max-width: 1240px;
+    margin: 0 auto;
+}
+
+
+header {
+    background-color: var(--bg-card);
+    padding: 25px 30px;
+    border-radius: var(--radius);
+    box-shadow: var(--shadow);
+    border: 1px solid var(--border-color);
+    margin-bottom: 35px;
+    border-left: 5px solid var(--primary-color);
+}
+
+header h1 {
+    font-size: 22px;
+    font-weight: 600;
+    color: var(--secondary-color);
+    letter-spacing: -0.5px;
+}
+
+header p {
+    color: var(--text-muted);
+    font-size: 13px;
+    margin-top: 3px;
+}
+
+.dashboard-layout {
+    display: flex;
+    gap: 30px;
+    flex-wrap: wrap;
+}
+
+.form-column {
+    flex: 1;
+    min-width: 320px;
+}
+
+.table-column {
+    flex: 2;
+    min-width: 650px;
+}
+
+
+.card {
+    background-color: var(--bg-card);
+    border-radius: var(--radius);
+    box-shadow: var(--shadow);
+    padding: 30px;
+    border: 1px solid var(--border-color);
+    margin-bottom: 25px;
+}
+
+.card-title {
+    font-size: 14px;
+    font-weight: 600;
+    color: var(--secondary-color);
+    margin-bottom: 25px;
+    padding-bottom: 10px;
+    border-bottom: 1px solid var(--border-color);
+    text-transform: uppercase;
+    letter-spacing: 0.8px;
+}
+
+
+.form-group {
+    margin-bottom: 18px;
+}
+
+.form-group label {
+    display: block;
+    font-size: 12px;
+    font-weight: 600;
+    color: var(--text-muted);
+    margin-bottom: 6px;
+    text-transform: uppercase;
+    letter-spacing: 0.3px;
+}
+
+.form-control {
+    width: 100%;
+    padding: 12px 14px;
+    font-size: 14px;
+    border-radius: 8px;
+    border: 1px solid #E2D7D8;
+    background-color: #FFF;
+    color: var(--text-main);
+    transition: all 0.2s ease-in-out;
+}
+
+.form-control:focus {
+    outline: none;
+    border-color: var(--primary-color);
+    box-shadow: 0 0 0 3px rgba(232, 167, 161, 0.15);
+}
+
+
+.btn-group {
+    display: flex;
+    gap: 12px;
+    margin-top: 25px;
+}
+
+.btn {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    padding: 12px 20px;
+    font-size: 14px;
+    font-weight: 500;
+    border-radius: 8px;
+    border: none;
+    cursor: pointer;
+    transition: all 0.2s ease;
+}
+
+.btn i {
+    margin-right: 6px;
+    font-style: normal;
+}
+
+.btn-primary {
+    background-color: var(--primary-color);
+    color: white;
+    flex: 2;
+}
+
+.btn-primary:hover {
+    background-color: var(--primary-dark);
+}
+
+.btn-success {
+    background-color: var(--success-color);
+    color: white;
+    flex: 2;
+}
+
+.btn-secondary {
+    background-color: #F2EBEB;
+    color: #6B5E5F;
+    flex: 1;
+}
+
+.btn-secondary:hover {
+    background-color: #E5DCDE;
+}
+
+
+.btn-edit {
+    background-color: #FDF0F0;
+    color: #B3736D;
+    padding: 6px 12px;
+    font-size: 12px;
+    margin-right: 5px;
+}
+
+.btn-edit:hover {
+    background-color: var(--accent-color);
+}
+
+.btn-delete {
+    background-color: #FFF3F2;
+    color: #C27674;
+    padding: 6px 12px;
+    font-size: 12px;
+}
+
+.btn-delete:hover {
+    background-color: #FADCDA;
+}
+
+/* Tabla de Datos del Listado */
+.table-responsive {
+    width: 100%;
+    overflow-x: auto;
+}
+
+table {
+    width: 100%;
+    border-collapse: collapse;
+    text-align: left;
+    font-size: 14px;
+}
+
+th {
+    background-color: #FAF5F6;
+    color: var(--secondary-color);
+    font-weight: 600;
+    padding: 14px 16px;
+    border-bottom: 2px solid var(--border-color);
+    text-transform: uppercase;
+    font-size: 11px;
+    letter-spacing: 0.5px;
+}
+
+td {
+    padding: 14px 16px;
+    border-bottom: 1px solid var(--border-color);
+    color: #594C4D;
+    vertical-align: middle;
+}
+
+tr:hover td {
+    background-color: #FAF6F6;
+}
+
+/* Placas Estilizadas (Badges) */
+.user-badge {
+    font-weight: 600;
+    color: var(--secondary-color);
+}
+
+.program-tag {
+    background-color: #F5EBEB;
+    color: #6B5E5F;
+    padding: 4px 10px;
+    border-radius: 6px;
+    font-size: 12px;
+    font-weight: 500;
+}
+
+.ficha-badge {
+    background-color: #FFF0ED;
+    color: #A36B62;
+    padding: 3px 10px;
+    border-radius: 12px;
+    font-size: 12px;
+    font-weight: 600;
+}
+
+/* Adaptación automática para teléfonos */
+@media (max-width: 900px) {
+    .dashboard-layout {
+        flex-direction: column;
+    }
+    .form-column, .table-column {
+        width: 100%;
+    }
+}

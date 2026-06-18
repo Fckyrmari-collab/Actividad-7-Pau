@@ -1,0 +1,106 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>SENA - Sistema de Gestión de Aprendices</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <div class="container">
+        <header>
+            <div class="logo-container">
+                <svg width="40" height="40" viewBox="0 0 100 100" fill="none" xmlns="http://www.w3.org/2000/svg">
+                    <circle cx="50" cy="20" r="12" fill="#E8A7A1"/>
+                    <path d="M15 55H85V43H15V55Z" fill="#E8A7A1"/>
+                    <path d="M25 55L45 90H55L35 55H25Z" fill="#E8A7A1"/>
+                    <path d="M75 55L55 90H45L65 55H75Z" fill="#E8A7A1"/>
+                </svg>
+            </div>
+            <div>
+                <h1>CENTRO PARA LA INDUSTRIA Y LA COMUNICACIÓN GRÁFICA</h1>
+                <p>Sistema de Información para Gestión y Registro de Aprendices • Patrón MVC</p>
+            </div>
+        </header>
+
+        <div class="dashboard-layout">
+            
+            <div class="form-column">
+                <div class="card">
+                    <div class="card-title">Formulario de Registro</div>
+                    
+                    <div class="form-group">
+                        <label for="documento">Documento de Identidad</label>
+                        <input type="number" id="documento" class="form-control" placeholder="Ej. 1023456789">
+                    </div>
+
+                    <div class="form-group">
+                        <label for="txtnombre">Nombre Completo</label>
+                        <input type="text" id="txtnombre" class="form-control" placeholder="Ej. Juan Pérez">
+                    </div>
+
+                    <div class="form-group">
+                        <label for="txtemail">Correo Electrónico</label>
+                        <input type="email" id="txtemail" class="form-control" placeholder="Ej. juan@misena.edu.co">
+                    </div>
+
+                    <div class="form-group">
+                        <label for="txttelefono">Número de Teléfono</label>
+                        <input type="text" id="txttelefono" class="form-control" placeholder="Ej. 3001234567">
+                    </div>
+
+                    <div class="form-group">
+                        <label for="txtprograma">Programa de Formación</label>
+                        <input type="text" id="txtprograma" class="form-control" placeholder="Ej. ADSO / Multimedia">
+                    </div>
+
+                    <div class="form-group">
+                        <label for="txtficha">Número de Ficha</label>
+                        <input type="text" id="txtficha" class="form-control" placeholder="Ej. 2874102">
+                    </div>
+
+                    <div class="btn-group">
+                        <button id="btnagregar" class="btn btn-primary">
+                            <i>💾</i> Registrar Aprendiz
+                        </button>
+                        <button id="btnlimpiar" class="btn btn-secondary">
+                            Cancelar / Limpiar
+                        </button>
+                    </div>
+                </div>
+            </div>
+
+            <div class="table-column">
+                <div class="card">
+                    <div class="card-title">Base de Datos de Aprendices Activos</div>
+                    
+                    <div class="table-responsive">
+                        <table>
+                            <thead>
+                                <tr>
+                                    <th>Documento</th>
+                                    <th>Nombre</th>
+                                    <th>Email</th>
+                                    <th>Teléfono</th>
+                                    <th>Programa</th>
+                                    <th>Ficha</th>
+                                    <th>Acciones</th>
+                                </tr>
+                            </thead>
+                            <tbody id="tablaaprendices">
+                                </tbody>
+                        </table>
+                    </div>
+                </div>
+            </div>
+
+        </div>
+    </div>
+
+    <script src="models/AprendizModel.js"></script>
+    <script src="views/AprendizView.js"></script>
+    <script src="controllers/AprendizController.js"></script>
+    <script src="app.js"></script>
+</body>
+</html>
